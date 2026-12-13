@@ -380,10 +380,7 @@ h3 { font-size: 1.2rem; }
 }
 
 @media (max-width: 40rem) {
-  .topbar-list .tb-address { display: none; }
-  .topbar-list li { padding-inline: 0; }
-  .topbar-row { gap: .75rem; }
-  .topbar-social span { display: none; }
+  .topbar { display: none; } /* no celular o menu começa direto; endereço, horário e telefone estão no hero e no contato */
   :root { --header-h: 4.4rem; }
   .brand-logo { width: 2.8rem; }
   .brand-name strong { font-size: 1.25rem; }
@@ -398,6 +395,11 @@ h3 { font-size: 1.2rem; }
   .therapies-copy .button, .grooming-copy .button, .about-copy .button, .center-action .button, .contact-actions .button { width: 100%; }
   .contact-map { min-height: 18rem; }
   .hero-name { left: 0; bottom: 4%; }
+  /* hero no celular: texto alinhado à esquerda e foto da Dra. sem textura, disco, anel e pata atrás */
+  .hero-copy { text-align: left; }
+  .hero-lead { margin-inline: 0; }
+  .hero-actions { justify-content: flex-start; }
+  .hero::before, .hero-disc, .hero-ring, .hero-art .paw-dots { display: none; }
   .footer-grid { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
   .footer-bottom { flex-direction: column; }
   .site-footer { padding-bottom: 5rem; }
