@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clínica Veterinária Santa Terezinha | Escolha a versão do site</title>
+  <!-- Página de apresentação das propostas. Quando a clínica escolher,
+       publique só a pasta da versão escolhida na raiz do domínio. -->
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="versao-1/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&amp;family=Quicksand:wght@700&amp;family=Inter:wght@400;600&amp;display=swap">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; }
+    body { min-height: 100svh; display: grid; place-items: center; padding: 3rem 1.25rem; background: radial-gradient(50rem 30rem at 50% 0%, #2f4a5c, transparent 70%), #222b37; color: #d3dbe4; font-family: "Inter", system-ui, sans-serif; }
+    main { width: min(100%, 58rem); text-align: center; }
+    .mark { display: grid; place-items: center; width: 5.5rem; height: 5.5rem; margin-inline: auto; border-radius: 50%; background: #fff; }
+    .mark img { width: 3.6rem; height: auto; }
+    .kicker { margin-top: 1.2rem; color: #8fd6cf; font-size: .76rem; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; }
+    h1 { margin-top: .4rem; color: #fff; font: 700 clamp(2.2rem, 6vw, 3.2rem)/1.05 "Baloo 2", system-ui, sans-serif; }
+    .sub { margin-top: .6rem; color: #8fd6cf; font-size: .74rem; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; }
+    .lead { max-width: 50ch; margin: 1.25rem auto 0; line-height: 1.6; }
+    ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin-top: 2.5rem; padding: 0; list-style: none; }
+    a.card { display: flex; flex-direction: column; gap: .6rem; height: 100%; padding: 1.75rem; color: inherit; text-align: left; text-decoration: none; transition: transform 250ms cubic-bezier(.23, 1, .32, 1); }
+    a:focus-visible { outline: 3px solid #8fd6cf; outline-offset: 3px; }
+    a.card:active { transform: scale(.98); }
+    a.card.v1 { border-radius: 2rem; background: #fff; color: #3d4a5c; }
+    a.card.v2 { border-radius: 1.5rem 1.5rem 1.5rem .4rem; background: #e3f4f3; color: #3d4a5c; box-shadow: inset 0 0 0 2px #2fa8a0; }
+    .swatches { display: flex; gap: .4rem; }
+    .swatches span { width: 1.4rem; aspect-ratio: 1; border-radius: 50%; box-shadow: inset 0 0 0 1px rgb(0 0 0 / .15); }
+    .tag { font-size: .7rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; opacity: .8; }
+    .v1 strong { color: #2a3442; font: 700 1.65rem/1.1 "Quicksand", system-ui, sans-serif; }
+    .v1 strong em { color: #1b7a74; font-style: normal; }
+    .v2 strong { color: #1f2733; font: 700 1.7rem/1.05 "Baloo 2", system-ui, sans-serif; }
+    .v2 strong em { color: #a8396b; font-style: normal; }
+    .desc { font-size: .95rem; line-height: 1.55; }
+    .go { margin-top: auto; padding-top: .6rem; color: #1b7a74; font-size: .76rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
+    @media (hover: hover) and (pointer: fine) { a.card:hover { transform: translateY(-4px); } }
+    @media (max-width: 40rem) { ul { grid-template-columns: 1fr; } }
+    @media (prefers-reduced-motion: reduce) { a.card { transition: none; } a.card:hover, a.card:active { transform: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="mark"><img src="versao-1/assets/logo-emblema.svg" width="101" height="106" alt=""></span>
+    <p class="kicker">Há 22 anos cuidando com amor e dedicação do seu pet</p>
+    <h1>Clínica Veterinária Santa Terezinha</h1>
+    <p class="sub">Juiz de Fora, MG</p>
+    <p class="lead">Duas propostas de site com o mesmo conteúdo e as cores do logo (turquesa, grafite e o vermelho do eletrocardiograma). Abra cada uma e escolha a que mais combina com a clínica.</p>
+    <ul>
+      <li>
+        <a class="card v1" href="versao-1/index.html">
+          <span class="swatches" aria-hidden="true"><span style="background:#ffffff"></span><span style="background:#2fa8a0"></span><span style="background:#1b7a74"></span><span style="background:#2a3442"></span></span>
+          <span class="tag">Versão 1</span>
+          <strong>Leve e <em>acolhedora</em></strong>
+          <span class="desc">Fundo claro, fotos em círculos sobre discos turquesa e serviços distribuídos ao redor de uma foto central. Faixa escura para ozonioterapia e laserterapia e faixa turquesa para o banho e tosa.</span>
+          <span class="go">Ver versão 1 →</span>
+        </a>
+      </li>
+      <li>
+        <a class="card v2" href="versao-2/index.html">
+          <span class="swatches" aria-hidden="true"><span style="background:#2fa8a0"></span><span style="background:#a8396b"></span><span style="background:#e3f4f3"></span><span style="background:#2a3442"></span></span>
+          <span class="tag">Versão 2</span>
+          <strong>No estilo do <em>Instagram</em></strong>
+          <span class="desc">Segue a identidade dos posts da clínica: bloco turquesa no topo, pílulas vinho, pontilhados e a linha do eletrocardiograma. Cartões de serviço com aba colorida e contato em faixa grafite.</span>
+          <span class="go">Ver versão 2 →</span>
+        </a>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>

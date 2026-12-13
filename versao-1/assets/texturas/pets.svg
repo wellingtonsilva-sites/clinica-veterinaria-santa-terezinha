@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="392" viewBox="0 0 480 392">
+  <defs>
+    <g id="pata">
+      <ellipse cx="-15" cy="-4" rx="3.8" ry="5.3" transform="rotate(-27 -15 -4)"/>
+      <ellipse cx="-6" cy="-13" rx="4" ry="5.7" transform="rotate(-9 -6 -13)"/>
+      <ellipse cx="6" cy="-13" rx="4" ry="5.7" transform="rotate(9 6 -13)"/>
+      <ellipse cx="15" cy="-4" rx="3.8" ry="5.3" transform="rotate(27 15 -4)"/>
+      <path d="M0-3C-5-3-7 2-11 6c-6 7-1 14 6 12 4-1.5 6-1.5 10 0 7 2 12-5 6-12C7 2 5-3 0-3Z"/>
+    </g>
+    <path id="osso" d="M-16-6H16a7.6 7.6 0 1 1 9 6 7.6 7.6 0 1 1-9 6H-16a7.6 7.6 0 1 1-9-6 7.6 7.6 0 1 1 9-6Z"/>
+    <path id="cruz" d="M-4-14h8q1 0 1 1v8h8q1 0 1 1v8q0 1-1 1H5v8q0 1-1 1h-8q-1 0-1-1V5h-8q-1 0-1-1v-8q0-1 1-1h8v-8q0-1 1-1Z"/>
+    <path id="coracao" d="M0 14C-3 12-16 3-16-5a8.6 8.6 0 0 1 16-4 8.6 8.6 0 0 1 16 4C16 3 3 12 0 14Z"/>
+    <path id="brilho" d="M0-10Q1-1 9 0 1 1 0 10-1 1-9 0-1-1 0-10Z"/>
+    <g id="bola">
+      <circle r="18"/>
+      <path d="M-11-14a23 23 0 0 1 0 28M11-14a23 23 0 0 0 0 28"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#1b7a74" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round">
+    <use xlink:href="#pata" transform="translate(53 45) rotate(-24)"/>
+    <use xlink:href="#brilho" transform="translate(158 36)"/>
+    <use xlink:href="#osso" transform="translate(254 51) rotate(26) scale(.87)"/>
+    <use xlink:href="#cruz" transform="translate(385 42) rotate(-12)"/>
+    <use xlink:href="#coracao" transform="translate(37 153) rotate(21) scale(.86)"/>
+    <use xlink:href="#bola" transform="translate(144 130) rotate(42)"/>
+    <path d="M227 145v13m-6.5-6.5h13m9-18v7m-3.5-3.5h7"/>
+    <g transform="translate(352 136) rotate(-26)">
+      <path d="M-15 0C-6-17 16-16 28 0 16 16-6 17-15 0Zm0 0-14-10q-3 10 0 20Zm22-10Q1 0 7 10"/>
+      <circle cx="15" cy="-2" r="1.8" stroke="none" fill="#1b7a74"/>
+    </g>
+    <use xlink:href="#cruz" transform="translate(77 238) rotate(15) scale(.87)"/>
+    <g transform="translate(193 237) rotate(-12)">
+      <path d="M-25 13l5-20q1-4 5-4h30q4 0 5 4l5 20m-54 0h58"/>
+      <use xlink:href="#coracao" transform="translate(0 1) scale(.38)" stroke-width="5.4"/>
+    </g>
+    <use xlink:href="#pata" transform="translate(309 226) rotate(22) scale(.9)"/>
+    <g transform="translate(431 221) rotate(13)">
+      <use xlink:href="#coracao" transform="scale(1.23)" stroke-width="2"/>
+      <path d="M-28 0h19l5-7L1 6l4-6h22"/>
+    </g>
+    <use xlink:href="#brilho" x="26" y="319"/>
+    <use xlink:href="#osso" transform="translate(131 331) rotate(-32) scale(.78)"/>
+    <use xlink:href="#coracao" transform="translate(254 336) rotate(-15) scale(.8)"/>
+    <use xlink:href="#bola" transform="translate(365 328) rotate(-28) scale(.86)"/>
+    <path d="M445 314v13m-6.5-6.5h13"/>
+  </g>
+  <g fill="#1b7a74" opacity=".68">
+    <circle cx="98" cy="94" r="3"/><circle cx="316" cy="34" r="3.5"/>
+    <circle cx="452" cy="99" r="3.5"/><circle cx="440" cy="109" r="2.4"/>
+    <circle cx="19" cy="246" r="2.8"/><circle cx="273" cy="276" r="3.5"/>
+    <circle cx="213" cy="303" r="2.6"/><circle cx="203" cy="311" r="3.5"/>
+    <circle cx="418" cy="368" r="3.4"/><circle cx="79" cy="357" r="2.6"/>
+    <circle cx="128" cy="192" r="2.7"/><circle cx="277" cy="115" r="3.2"/>
+  </g>
+</svg>
