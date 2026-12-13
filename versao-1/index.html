@@ -18,7 +18,6 @@
   <link rel="preload" as="image" href="assets/dra-rosiane-peronio.webp" fetchpriority="high">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
-  <!-- CONFIRMAR horários: só o sábado (9h às 12h) foi confirmado; por isso não há openingHours no JSON-LD. -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -35,6 +34,10 @@
       "addressRegion": "MG",
       "addressCountry": "BR"
     },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "12:00" }
+    ],
     "areaServed": "Juiz de Fora",
     "sameAs": ["https://instagram.com/vetsantaterezinha"]
   }
@@ -81,7 +84,7 @@
     <div class="shell topbar-row">
       <ul class="topbar-list">
         <li class="tb-address"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Cl%C3%ADnica%20Veterin%C3%A1ria%20Santa%20Terezinha%2C%20Avenida%20Rui%20Barbosa%2C%20881%2C%20Santa%20Terezinha%2C%20Juiz%20de%20Fora%20-%20MG" data-route="google" target="_blank" rel="noopener">Av. Rui Barbosa, 881 – Santa Terezinha, Juiz de Fora<span class="sr-only"> (abre o Google Maps em nova aba)</span></a></li>
-        <li class="tb-hours"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>Sábados das 9h às 12h<!-- CONFIRMAR demais horários --></li>
+        <li class="tb-hours"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>Seg. a sex. 9h às 18h · Sáb. 9h às 12h</li>
         <li class="tb-phone"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg><a href="https://wa.me/553232244545?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento%20para%20o%20meu%20pet." target="_blank" rel="noopener">(32) 3224-4545<span class="sr-only"> (WhatsApp, abre em nova aba)</span></a></li>
       </ul>
       <a class="topbar-social" href="https://instagram.com/vetsantaterezinha" target="_blank" rel="noopener" aria-label="Instagram @vetsantaterezinha (abre em nova aba)"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg><span>@vetsantaterezinha</span></a>
@@ -183,7 +186,7 @@
           <p class="eyebrow">Tratamentos modernos</p>
           <h2 id="terapias-titulo">Ozonioterapia e <em>laserterapia</em></h2>
           <p>Terapias complementares que somam ao tratamento do seu pet, com menos desconforto e recuperação mais rápida.</p>
-          <a class="button button-white" href="https://wa.me/553232244545?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20tenho%20uma%20d%C3%BAvida%20sobre%20a%20sa%C3%BAde%20do%20meu%20pet." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Saber se é indicado para o meu pet<span class="sr-only"> (abre o WhatsApp em nova aba)</span></a>
+          <a class="button button-white" href="https://wa.me/553232244545?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20se%20a%20ozonioterapia%20ou%20a%20laserterapia%20%C3%A9%20indicada%20para%20o%20meu%20pet." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Saber se é indicado para o meu pet<span class="sr-only"> (abre o WhatsApp em nova aba)</span></a>
         </div>
         <ul class="therapy-cards" data-reveal-group>
           <li class="therapy"><span class="therapy-ico"><svg class="icon" aria-hidden="true"><use href="#i-vet-ozonioterapia"/></svg></span><h3>Ozonioterapia</h3><p>Terapia complementar que auxilia no tratamento de diversas condições, com menos desconforto para o pet.</p></li>
@@ -215,21 +218,18 @@
       </div>
     </section>
 
-    <!-- Banho e tosa: faixa turquesa com fotos e três cartões sobrepostos -->
+    <!-- Banho e tosa com foto de fundo e três cartões sobrepostos -->
     <section class="grooming" id="banho-e-tosa" aria-labelledby="banho-titulo">
       <div class="grooming-band">
-        <div class="shell grooming-grid">
+        <div class="shell">
           <div class="grooming-copy" data-reveal>
             <p class="eyebrow eyebrow-light">Banho e tosa</p>
             <h2 id="banho-titulo">Banho e tosa com carinho</h2>
             <p>Seu pet limpo, cheiroso e bem cuidado, no mesmo lugar onde ele já é acompanhado pela equipe veterinária.</p>
             <a class="button button-white" href="https://wa.me/553232244545?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20banho%20e%20tosa%20para%20o%20meu%20pet." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Agendar banho e tosa<span class="sr-only"> (abre o WhatsApp em nova aba)</span></a>
           </div>
-          <div class="grooming-photos" data-reveal>
-            <img src="assets/banho-tosa-poodle.webp" width="1200" height="900" alt="Poodle branco recém-tosado, com o pelo fofo e arrumado" loading="lazy" decoding="async">
-            <img src="assets/banho-tosa-shihtzu.webp" width="1200" height="900" alt="Shih tzu preto e branco depois do banho, com laço no topete" loading="lazy" decoding="async">
-          </div>
         </div>
+        <img class="grooming-bg" src="assets/banho-dupla.webp" width="1536" height="1024" alt="Jack Russell e Yorkshire lado a lado no banho, com espuma na cabeça e bolhas de sabão ao redor" loading="lazy" decoding="async">
       </div>
       <ul class="shell grooming-cards" data-reveal-group>
         <li><span class="g-ico"><svg class="icon" aria-hidden="true"><use href="#i-vet-banho"/></svg></span><h3>Banho</h3><p>Seu pet limpo, cheiroso e confortável, tratado com paciência do começo ao fim.</p></li>
@@ -372,7 +372,7 @@
           <ul class="info-list">
             <li><span><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span><div><h3>Endereço</h3><p data-map-address>Avenida Rui Barbosa, 881 – Santa Terezinha, Juiz de Fora/MG</p></div></li>
             <li><span><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span><div><h3>Telefone e WhatsApp</h3><p><a href="https://wa.me/553232244545?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento%20para%20o%20meu%20pet." target="_blank" rel="noopener">(32) 3224-4545</a></p></div></li>
-            <li><span><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span><div><h3>Horário</h3><p>Sábado das 9h às 12h<br>Demais horários: consulte pelo WhatsApp<!-- CONFIRMAR horários de segunda a sexta --></p></div></li>
+            <li><span><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span><div><h3>Horário</h3><p>Segunda a sexta: 9h às 18h<br>Sábado: 9h às 12h<br>Domingo: fechado</p></div></li>
             <li><span><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></span><div><h3>Instagram</h3><p><a href="https://instagram.com/vetsantaterezinha" target="_blank" rel="noopener">@vetsantaterezinha</a></p></div></li>
           </ul>
           <div class="contact-actions">
